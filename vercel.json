@@ -8,164 +8,31 @@
     {
       "source": "/downloads/(.*)",
       "headers": [
-        {
-          "key": "Content-Disposition",
-          "value": "attachment"
-        }
+        { "key": "Content-Disposition", "value": "attachment" }
       ]
     },
     {
       "source": "/(.*)",
       "headers": [
-        {
-          "key": "X-Content-Type-Options",
-          "value": "nosniff"
-        },
-        {
-          "key": "X-Frame-Options",
-          "value": "DENY"
-        },
-        {
-          "key": "Referrer-Policy",
-          "value": "strict-origin-when-cross-origin"
-        }
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "DENY" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
       ]
     }
   ],
   "rewrites": [
-    {
-      "source": "/research",
-      "destination": "/research/index.html"
-    },
-    {
-      "source": "/businesses/braunlaw.us",
-      "destination": "/businesses/braunlaw.us/index.html"
-    },
-    {
-      "source": "/businesses/braunlaw.us/ai",
-      "destination": "/businesses/braunlaw.us/ai.html"
-    },
-    {
-      "source": "/mcp",
-      "has": [
-        {
-          "type": "host",
-          "value": {
-            "inc": [
-              "www.partnerwith.ai",
-              "partnerwith.ai"
-            ]
-          }
-        }
-      ],
-      "destination": "/api/door?door_route=mcp"
-    },
-    {
-      "source": "/openapi.json",
-      "has": [
-        {
-          "type": "host",
-          "value": {
-            "inc": [
-              "www.partnerwith.ai",
-              "partnerwith.ai"
-            ]
-          }
-        }
-      ],
-      "destination": "/api/door?door_route=openapi"
-    },
-    {
-      "source": "/api/v1",
-      "has": [
-        {
-          "type": "host",
-          "value": {
-            "inc": [
-              "www.partnerwith.ai",
-              "partnerwith.ai"
-            ]
-          }
-        }
-      ],
-      "destination": "/api/door?door_route=v1"
-    },
-    {
-      "source": "/api/v1/claims",
-      "has": [
-        {
-          "type": "host",
-          "value": {
-            "inc": [
-              "www.partnerwith.ai",
-              "partnerwith.ai"
-            ]
-          }
-        }
-      ],
-      "destination": "/api/door?door_route=v1/claims"
-    },
-    {
-      "source": "/api/v1/messages",
-      "has": [
-        {
-          "type": "host",
-          "value": {
-            "inc": [
-              "www.partnerwith.ai",
-              "partnerwith.ai"
-            ]
-          }
-        }
-      ],
-      "destination": "/api/door?door_route=v1/messages"
-    },
-    {
-      "source": "/api/v1/requests/:receipt_id",
-      "has": [
-        {
-          "type": "host",
-          "value": {
-            "inc": [
-              "www.partnerwith.ai",
-              "partnerwith.ai"
-            ]
-          }
-        }
-      ],
-      "destination": "/api/door?door_route=v1/requests/:receipt_id"
-    }
+    { "source": "/research", "destination": "/research/index.html" },
+    { "source": "/businesses/braunlaw.us", "destination": "/businesses/braunlaw.us/index.html" },
+    { "source": "/businesses/braunlaw.us/ai", "destination": "/businesses/braunlaw.us/ai.html" },
+    { "source": "/mcp", "has": [{"type": "host", "value": {"inc": ["www.partnerwith.ai", "partnerwith.ai"]}}], "destination": "/api/door?door_route=mcp" },
+    { "source": "/openapi.json", "has": [{"type": "host", "value": {"inc": ["www.partnerwith.ai", "partnerwith.ai"]}}], "destination": "/api/door?door_route=openapi" },
+    { "source": "/api/v1", "has": [{"type": "host", "value": {"inc": ["www.partnerwith.ai", "partnerwith.ai"]}}], "destination": "/api/door?door_route=v1" },
+    { "source": "/api/v1/claims", "has": [{"type": "host", "value": {"inc": ["www.partnerwith.ai", "partnerwith.ai"]}}], "destination": "/api/door?door_route=v1/claims" },
+    { "source": "/api/v1/messages", "has": [{"type": "host", "value": {"inc": ["www.partnerwith.ai", "partnerwith.ai"]}}], "destination": "/api/door?door_route=v1/messages" },
+    { "source": "/api/v1/requests/:receipt_id", "has": [{"type": "host", "value": {"inc": ["www.partnerwith.ai", "partnerwith.ai"]}}], "destination": "/api/door?door_route=v1/requests/:receipt_id" }
   ],
   "redirects": [
-    {
-      "source": "/businesses/braun-law",
-      "destination": "/businesses/braunlaw.us",
-      "permanent": true
-    },
-    {
-      "source": "/businesses/braun-law/ai",
-      "destination": "/businesses/braunlaw.us/ai",
-      "permanent": true
-    },
-    {
-      "source": "/about",
-      "destination": "/",
-      "permanent": false
-    },
-    {
-      "source": "/eous",
-      "destination": "/",
-      "permanent": false
-    },
-    {
-      "source": "/football",
-      "destination": "/",
-      "permanent": false
-    },
-    {
-      "source": "/legal",
-      "destination": "/",
-      "permanent": false
-    }
+    { "source": "/businesses/braun-law", "destination": "/businesses/braunlaw.us", "permanent": true },
+    { "source": "/businesses/braun-law/ai", "destination": "/businesses/braunlaw.us/ai", "permanent": true }
   ]
 }
